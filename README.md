@@ -6,7 +6,7 @@ Tell it **where** to tap, or **what words** to look for, and it keeps tapping on
 
 **Free · no root · no ads · no account · no internet permission** (it cannot send anything off your phone) · Android 8+
 
-**Download:** get `vibrations.apk` from the [latest release](https://github.com/pwntechx/Vibrations/releases/latest). Never installed an APK before? Follow the [step-by-step install guide](#how-to-install-sideload-the-apk).
+**Download:** get `vibrations.apk` from the [latest release](https://github.com/pwntechx/Vibrations/releases/latest), or from [itch.io](https://pwntechx.itch.io/vibrations). Never installed an APK before? Follow the [step-by-step install guide](#how-to-install-sideload-the-apk).
 
 **Discussion:** questions, tips and feedback on the [XDA Forums thread](https://xdaforums.com/t/app-8-0-free-vibrations-auto-clicker-that-taps-by-text-on-device-ocr-no-root-no-internet-permission.4811939/).
 
