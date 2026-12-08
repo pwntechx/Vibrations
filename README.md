@@ -8,6 +8,10 @@ Tell it **where** to tap, or **what words** to look for, and it keeps tapping on
 
 **Download:** get `vibrations.apk` from the [latest release](https://github.com/pwntechx/Vibrations/releases/latest), or from [itch.io](https://pwntechx.itch.io/vibrations). Never installed an APK before? Follow the [step-by-step install guide](#how-to-install-sideload-the-apk).
 
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/pwntechx/Vibrations"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54"></a>
+
+**Automatic updates:** install through [Obtainium](https://github.com/ImranR98/Obtainium) (tap the badge on your phone) and it will notify you and update Vibrations whenever a new release comes out here.
+
 **Discussion:** questions, tips and feedback on the [XDA Forums thread](https://xdaforums.com/t/app-8-0-free-vibrations-auto-clicker-that-taps-by-text-on-device-ocr-no-root-no-internet-permission.4811939/).
 
 <p>
@@ -119,7 +123,7 @@ If Android asks to allow **notifications**, allow them: that's where the "screen
 
 ### Updating
 
-Download the new APK and install it over the old one, and your settings stay. If a future release says it's signed with a different key, uninstall the old version first.
+Download the new APK and install it over the old one, and your settings stay. Or let [Obtainium](https://github.com/ImranR98/Obtainium) do it for you: add `https://github.com/pwntechx/Vibrations` once and it updates automatically. If a future release says it's signed with a different key, uninstall the old version first.
 
 ### Check your download (optional)
 
