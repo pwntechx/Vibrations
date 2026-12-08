@@ -14,11 +14,57 @@ Tell it **where** to tap, or **what words** to look for, and it keeps tapping on
 
 ## What it does
 
-- **Taps a spot on a timer.** Drag the circle onto a button, set how often (for example every 3000 ms), press START. It taps there until you stop it.
-- **Finds words and taps them.** Turn on text detection, drag a box over the part of the screen to watch, and type the words, separated by `;` (`Start;Exit;Continue`). Whenever one of those words shows up in the box, Vibrations taps on it. With *scan whole screen* it looks everywhere and taps every match.
-- **Watches a second spot.** If the button moves between two places (a panel that is sometimes collapsed, sometimes expanded), add a second, dashed box and it checks both.
-- **Runs two jobs at once.** Vibration I and Vibration II are independent: each has its own interval, its own target and its own start delay (DELAY 30s gives you time to switch to the other app first).
-- **Stays out of your way.** While it runs, a slim rail sits at the edge of the screen over any app, with pause, GO, tap, text and box controls for each slot. It fades when you're not touching it and folds into a small tab.
+Vibrations has two independent tap jobs, **Vibration I** and **Vibration II**. Each one can tap a fixed spot, tap words it finds on screen, or both. You set them up in the app, then control them from a small rail while you use other apps.
+
+### Tap a spot on a timer (Single Location Auto Tap)
+
+1. Turn on **Single Location Auto Tap**. A circle appears on screen.
+2. Drag the circle onto the button you want pressed.
+3. Set the **Interval (ms)**: the time between taps. 3000 is one tap every 3 seconds; the line under the box shows it in seconds. Leave it empty and it uses the default, 5 seconds.
+4. Press **START**. It taps that spot every interval until you press STOP.
+
+Good for anything that always sits in the same place: a "Next" button, a skip arrow, a reload button.
+
+### Find words and tap them (Text Detection Auto Tap)
+
+1. Turn on **Text Detection Auto Tap**. A box appears on screen.
+2. Drag the box over the part of the screen where the button shows up. Drag the bottom-right corner to resize it, and use the × to close it.
+3. In **Target text**, type the words to look for, separated by `;`, for example `Start;Exit;Continue`. Upper and lower case don't matter, and part of a word is enough (`Contin` matches "Continue").
+4. Press **START**. Vibrations reads the box about every 1.5 seconds. When one of your words appears, it taps right on that word, at most once per interval.
+
+Details that make it dependable:
+- **One tap per cycle.** If several of your words appear on the same button, it taps once, on the clearest match, not on each word.
+- **No blind taps.** If it can tell the word is there but can't pin down exactly where, it skips that cycle and waits for the next reading instead of tapping a guess.
+- **Scan whole screen.** Turn this on to look everywhere instead of inside a box. This is useful when the button can appear anywhere.
+- **Watch a second spot too.** Some buttons move: a panel that is sometimes collapsed and sometimes expanded. Turn this on and a second, dashed box appears; it looks in both places.
+- **Both at once.** With text detection and the circle both on, the circle keeps tapping on its interval while the words are tapped whenever they appear.
+
+### Start later (DELAY 30s)
+
+Press **DELAY 30s** instead of START to begin 30 seconds from now. That gives you time to switch to the other app and get it ready. The countdown shows as WAIT on the slot and on the rail.
+
+### Two jobs at the same time
+
+Vibration I and Vibration II each have their own interval, circle, boxes, words and delay. Run one on a timer and the other on text, or both on different buttons. Their boxes are colour-coded so you can tell them apart (I is cyan, II is amber).
+
+### The rail
+
+While Vibrations is running, a slim rail stays at the edge of the screen on top of any app, so you never have to come back to Vibrations to control it.
+
+- **pause:** stops everything that's running; press it again to resume exactly the jobs it stopped.
+- **I ✎ / II ✎:** opens a small editor to change that job's interval and words without leaving the app you're in.
+- **GO:** starts or stops that job.
+- **tap / text / box 2:** turn the circle, the text box and the second box on or off.
+- **close:** removes the rail.
+- **‹** folds the rail into a small tab at the edge; tap the tab to bring it back. Drag the top of the rail to move it.
+
+While jobs are running, the rail fades to about a third so it doesn't cover what you're watching. It comes back to full for a few seconds when you touch it.
+
+### Everything else
+
+- **clear** empties a field. **reset overlay** puts that job's circle and boxes back where they started.
+- **The OCR pill** at the top turns screen reading on or off. The status line under the title tells you what's happening: READY, SCREEN READING ACTIVE, or what's missing.
+- **It remembers.** Your intervals, words and where you left the circle and boxes are kept for next time.
 - **A story inside.** Tap the VIBRATIONS title to read *The Wake Primer*.
 
 ## Permissions, and why
