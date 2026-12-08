@@ -1,8 +1,10 @@
-# Vibrations
+# Vibrations: free Android auto clicker with text detection (OCR)
 
 Vibrations taps your screen for you.
 
-Tell it **where** to tap, or **what words** to look for, and it keeps tapping on its own while you do something else: skip buttons, "Continue" prompts, "Claim" and "Collect" buttons, anything you'd otherwise sit and press over and over. It reads the screen on your device with built-in text recognition (Tesseract OCR), so it works in any app, with no internet and no account.
+Tell it **where** to tap, or **what words** to look for, and it keeps tapping on its own while you do something else: skip buttons, "Continue" prompts, "Claim" and "Collect" buttons, anything you'd otherwise sit and press over and over. It reads the screen on your device with built-in text recognition (Tesseract OCR), so it works in any app.
+
+**Free · no root · no ads · no account · no internet permission** (it cannot send anything off your phone) · Android 8+
 
 **Download:** get `vibrations.apk` from the [latest release](https://github.com/pwntechx/Vibrations/releases/latest).
 
@@ -79,6 +81,26 @@ While jobs are running, the rail fades to about a third so it doesn't cover what
 3. Open Vibrations and grant the permissions it requests (it needs them to tap and to read the screen).
 
 Everything runs on your device; nothing is uploaded. When text detection reads a box and finds nothing, the app may save that box as a picture in `Download/ocr_debug` to help troubleshooting. These are deleted automatically after 5 minutes. It also keeps a small activity log in `Download`.
+
+## FAQ
+
+**Is this an auto clicker for Android?**
+Yes. Vibrations is an auto clicker (also called an auto tapper or tap automation app). It can repeat taps on a timer at a fixed position, like a classic clicker, and it can also tap buttons by reading the words on them.
+
+**Does it need root?**
+No. It uses Android's Accessibility service to tap, which any phone or tablet on Android 8 or newer supports.
+
+**Can it click a button that moves or only appears sometimes?**
+Yes. That's what text detection is for: it watches for the button's words and taps only when they appear, wherever they are inside the box (or anywhere, with scan whole screen).
+
+**Does it work in games and other apps?**
+It taps whatever is on screen, in any app. Text detection works best on clear, readable button text.
+
+**Does it collect my data?**
+No. The app has no internet permission, no ads, no analytics and no account. Screen reading happens on your device and stays there.
+
+**Is it safe to install from GitHub?**
+The APK is published here with its SHA-256 checksum on the release page, so you can check that your download is the same file.
 
 ## Notes
 
