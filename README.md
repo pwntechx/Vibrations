@@ -8,6 +8,8 @@ Tell it **where** to tap, or **what words** to look for, and it keeps tapping on
 
 **Download:** get `vibrations.apk` from the [latest release](https://github.com/pwntechx/Vibrations/releases/latest). Never installed an APK before? Follow the [step-by-step install guide](#how-to-install-sideload-the-apk).
 
+**Discussion:** questions, tips and feedback on the [XDA Forums thread](https://xdaforums.com/t/app-8-0-free-vibrations-auto-clicker-that-taps-by-text-on-device-ocr-no-root-no-internet-permission.4811939/).
+
 <p>
   <img src="screenshots/main.jpg" width="300" alt="Main screen: two independent tap slots, Vibration I and II">
   <img src="screenshots/text-detection.jpg" width="300" alt="Text detection: drag a box over the text to watch, type the words to tap">
