@@ -6,7 +6,7 @@ Tell it **where** to tap, or **what words** to look for, and it keeps tapping on
 
 **Free · no root · no ads · no account · no internet permission** (it cannot send anything off your phone) · Android 8+
 
-**Download:** get `vibrations.apk` from the [latest release](https://github.com/pwntechx/Vibrations/releases/latest).
+**Download:** get `vibrations.apk` from the [latest release](https://github.com/pwntechx/Vibrations/releases/latest). Never installed an APK before? Follow the [step-by-step install guide](#how-to-install-sideload-the-apk).
 
 <p>
   <img src="screenshots/main.jpg" width="300" alt="Main screen: two independent tap slots, Vibration I and II">
@@ -74,11 +74,60 @@ While jobs are running, the rail fades to about a third so it doesn't cover what
 - **Accessibility:** this is what lets Vibrations tap on your behalf. Android asks you to turn it on in Settings.
 - **Screen recording:** only needed for text detection, so the app can read the words in your boxes. Android shows its own consent prompt, and the app shows a notice while reading is on.
 
-## Install
+## How to install (sideload) the APK
 
-1. Download `vibrations.apk` on your Android device.
-2. Allow your browser or file manager to install unknown apps when Android asks.
-3. Open Vibrations and grant the permissions it requests (it needs them to tap and to read the screen).
+Vibrations isn't on the Play Store, so you install the APK file yourself. This is called sideloading. It takes about two minutes.
+
+### 1. Download
+
+On your Android phone or tablet, open the [latest release](https://github.com/pwntechx/Vibrations/releases/latest) and tap **vibrations.apk** under *Assets*.
+
+Your browser may warn that *"this type of file can harm your device"*. That's the standard warning for every APK; tap **Download anyway**.
+
+### 2. Allow installs from your browser or file manager
+
+Open the downloaded file (from the download notification, or **Files → Downloads**). The first time, Android blocks it and offers **Settings**:
+
+- Tap **Settings**, turn on **Allow from this source**, then go back and tap **Install**.
+- If you don't get the prompt: **Settings → Apps → Special app access → Install unknown apps**, pick the app you downloaded with (Chrome, Files…), and turn on **Allow from this source**.
+- The menu names vary a little by brand (Samsung, Xiaomi, Pixel…). Searching Settings for *"unknown apps"* finds it.
+
+### 3. Get past Play Protect
+
+Google Play Protect may say *"App scan recommended"* or *"Unsafe app blocked"*, because the app isn't from the Play Store and is signed with a developer (debug) key. Tap **More details → Install anyway**, or **Scan app** and then install. The app has no internet permission, so it cannot send anything anywhere.
+
+### 4. Turn on the Accessibility service (this is what taps)
+
+Open Vibrations. It shows **Accessibility service is off** with a button to open Settings. Then:
+
+**Settings → Accessibility → Installed apps** (or *Downloaded apps*) **→ Vibrations →** turn it **on** and confirm.
+
+**If the switch is greyed out or says "Restricted setting"** (Android 13 and newer do this for sideloaded apps):
+1. Go to **Settings → Apps → Vibrations** (the App info page).
+2. Tap the **⋮** menu in the top-right corner and choose **Allow restricted settings**. Confirm with your PIN or fingerprint.
+3. Go back to Accessibility and turn Vibrations on. The switch works now.
+
+(If you don't see **⋮**, open Accessibility and try to turn Vibrations on once first; the menu item appears after that attempt.)
+
+### 5. Allow screen reading (only for text detection)
+
+The first time you use **Text Detection Auto Tap**, Android asks to let Vibrations record or cast your screen. Choose **Start now**; on Android 14 and newer, choose **Entire screen**. This is how it reads the words in your boxes. It happens on the device, and the app shows a notice while reading is on.
+
+If Android asks to allow **notifications**, allow them: that's where the "screen reading is on" notice appears.
+
+### Updating
+
+Download the new APK and install it over the old one, and your settings stay. If a future release says it's signed with a different key, uninstall the old version first.
+
+### Check your download (optional)
+
+Each release lists the file's SHA-256 checksum. On a computer: `sha256sum vibrations.apk` (Linux/macOS) or `certutil -hashfile vibrations.apk SHA256` (Windows). If it matches the release page, you have the exact file published here.
+
+### If something doesn't work
+
+- **Nothing happens when it should tap:** Accessibility can get switched off by Android after an update or a battery cleanup. Turn it off and on again in Accessibility settings.
+- **It stops when the screen is off or after a while:** some phones (especially Xiaomi, Samsung, Huawei) kill background apps. Set Vibrations' battery usage to **Unrestricted** in **Settings → Apps → Vibrations → Battery**.
+- **Text detection doesn't find the word:** make the box a little larger than the button, and use a word that's clearly visible on it.
 
 Everything runs on your device; nothing is uploaded. When text detection reads a box and finds nothing, the app may save that box as a picture in `Download/ocr_debug` to help troubleshooting. These are deleted automatically after 5 minutes. It also keeps a small activity log in `Download`.
 
